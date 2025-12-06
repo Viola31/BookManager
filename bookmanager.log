@@ -1,0 +1,88 @@
+груд. 06, 2025 2:46:36 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 2:46:36 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 2:46:36 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 2:46:36 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 2:46:36 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 2:46:36 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 2:46:36 ПП ua.edu.university.bookmanager.BookController <init>
+CONFIG: Контролер ініціалізовано.
+груд. 06, 2025 2:46:36 ПП ua.edu.university.bookmanager.BookController run
+INFO: Запуск головного циклу програми.
+груд. 06, 2025 2:46:36 ПП ua.edu.university.bookmanager.BookService getAllBooks
+FINER: Запит на отримання всіх книг.
+груд. 06, 2025 2:48:44 ПП java.lang.Shutdown logRuntimeExit
+FINE: Runtime.exit() called with status: 130
+java.lang.Throwable: Runtime.exit(130)
+	at java.base/java.lang.Shutdown.logRuntimeExit(Shutdown.java:179)
+	at java.base/java.lang.Shutdown.exit(Shutdown.java:160)
+	at java.base/java.lang.Terminator$1.handle(Terminator.java:51)
+	at java.base/jdk.internal.misc.Signal$1.run(Signal.java:218)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+груд. 06, 2025 2:49:22 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 2:49:22 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 2:49:22 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 2:49:22 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 2:49:22 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 2:49:22 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 2:49:22 ПП ua.edu.university.bookmanager.BookController <init>
+CONFIG: Контролер ініціалізовано.
+груд. 06, 2025 2:49:22 ПП ua.edu.university.bookmanager.BookController run
+INFO: Запуск головного циклу програми.
+груд. 06, 2025 2:49:22 ПП ua.edu.university.bookmanager.BookService getAllBooks
+FINER: Запит на отримання всіх книг.
+груд. 06, 2025 2:51:16 ПП java.lang.Shutdown logRuntimeExit
+FINE: Runtime.exit() called with status: 130
+java.lang.Throwable: Runtime.exit(130)
+	at java.base/java.lang.Shutdown.logRuntimeExit(Shutdown.java:179)
+	at java.base/java.lang.Shutdown.exit(Shutdown.java:160)
+	at java.base/java.lang.Terminator$1.handle(Terminator.java:51)
+	at java.base/jdk.internal.misc.Signal$1.run(Signal.java:218)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+груд. 06, 2025 2:51:31 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 2:51:31 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 2:51:31 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 2:51:31 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 2:51:31 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 2:51:31 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 2:51:31 ПП ua.edu.university.bookmanager.BookController <init>
+CONFIG: Контролер ініціалізовано.
+груд. 06, 2025 2:51:31 ПП ua.edu.university.bookmanager.BookController run
+INFO: Запуск головного циклу програми.
+груд. 06, 2025 2:51:31 ПП ua.edu.university.bookmanager.BookService getAllBooks
+FINER: Запит на отримання всіх книг.
+груд. 06, 2025 2:52:20 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 4
+груд. 06, 2025 2:52:20 ПП ua.edu.university.bookmanager.BookService sortBooksByPublisher
+INFO: Сортування книг за видавництвом.
+груд. 06, 2025 2:52:30 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 3
+груд. 06, 2025 2:52:41 ПП ua.edu.university.bookmanager.BookController run
+FINE: Запит року: 2 022
+груд. 06, 2025 2:52:41 ПП ua.edu.university.bookmanager.BookService getBooksPublishedAfterYear
+INFO: Фільтрація книг, виданих після року: 2 022
+груд. 06, 2025 2:55:05 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 0
+груд. 06, 2025 2:55:05 ПП ua.edu.university.bookmanager.BookController run
+INFO: Користувач обрав вихід. Зупинка циклу.
+груд. 06, 2025 2:55:05 ПП ua.edu.university.bookmanager.Main main
+INFO: Завершення програми BookManager.
